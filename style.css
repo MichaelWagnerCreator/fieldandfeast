@@ -241,6 +241,11 @@ footer a:hover {
 	nav ul {
 		gap: 20rem;
 	}
+	main {
+		max-width: 1200px;
+		justify-content: center;
+		margin: 0 auto;
+	}
 	main > section:nth-of-type(3) div {
 		display: grid;
 		grid-template-columns: repeat(5, 1fr);
